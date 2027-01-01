@@ -383,3 +383,4 @@ Threshold is not affiliated with or endorsed by Garmin. Garmin and Garmin Connec
 ## License
 
 [MIT](LICENSE)
+
